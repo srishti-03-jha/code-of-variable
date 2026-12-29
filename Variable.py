@@ -43,3 +43,12 @@ print(x+y)
 x=input("enter first number")
 y=input("enter second number")
 print(float(x)+float(y))
+x=float(input("enter first number"))
+y=float(input("enter second number"))
+print(x+y)
+
+x=float(input("enter first number"))
+y=float(input("enter second number"))
+print(x+y)
+
+
